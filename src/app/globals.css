@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+}
+
+html {
+  scrollbar-width: thin; /* For Firefox */
+  scrollbar-color: #ff7e24 #f0f0f0; /* Thumb color and track color */
+}
+
+/* For WebKit-based browsers (Chrome, Safari, etc.) */
+::-webkit-scrollbar {
+  width: 5px; /* Width of the scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f0f0; /* Track color */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #ff7e24; /* Thumb color */
+  border-radius: 10px; /* Rounded corners */
+  border: 1px solid #f0f0f0; /* Adds padding around the thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #ff7e24; /* Thumb color on hover */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.custom-quill .ql-toolbar {
+  border: none;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.custom-quill .ql-container {
+  border: none;
+  min-height: 420px;
+}
+
+.custom-quill .ql-editor {
+  min-height: 420px;
+  padding: 20px;
+}
